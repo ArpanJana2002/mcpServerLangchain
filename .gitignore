@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+.env
+
+# IDE / editor config
+.vscode/
+.idea/
+
+# OS-specific cruft
+.DS_Store
+Thumbs.db
+
+# Local tooling / lockfiles (keep in git only if you want)
+*.log
